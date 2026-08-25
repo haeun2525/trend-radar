@@ -1,0 +1,20 @@
+# 브라우저 로그인 세션 (인스타 쿠키 — 절대 커밋 금지)
+profile/
+profile_global/
+
+# API 키 (.env.example 이 만들라고 안내하는 파일 — 절대 커밋 금지)
+.env
+
+# 수집 산출물·런타임 데이터
+reports/
+runs/
+history.json
+brands.json
+alerts.json
+board.json
+rotation.json
+custom_seeds.json
+
+__pycache__/
+*.log
+.DS_Store
